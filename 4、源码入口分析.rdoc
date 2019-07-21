@@ -1,14 +1,14 @@
 在 web 应用下，我们来分析 Runtime + Compiler 构建出来的 Vue.js，它的入口是 src/platforms/web/entry-runtime-with-compiler.js
 /* @flow */
 
-import config from 'core/config'
-import { warn, cached } from 'core/util/index'
-import { mark, measure } from 'core/util/perf'
+import config from 'core/config';
+import { warn, cached } from 'core/util/index';
+import { mark, measure } from 'core/util/perf';
 
-import Vue from './runtime/index'
-import { query } from './util/index'
-import { compileToFunctions } from './compiler/index'
-import { shouldDecodeNewlines, shouldDecodeNewlinesForHref } from './util/compat'
+import Vue from './runtime/index';
+import { query } from './util/index';
+import { compileToFunctions } from './compiler/index';
+import { shouldDecodeNewlines, shouldDecodeNewlinesForHref } from './util/compat';
 
 const idToTemplate = cached(id => {
   const el = query(id)
